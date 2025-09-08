@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>T-Shirts Shop</title>
+  <style>
+    body {
+      text-align: center; 
+      padding: 20px;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #00a2b8, #003f5c); 
+      color: #fff;
+    }
+
+    h1 {
+      margin-bottom: 20px;
+      font-size: 2.5rem;
+      letter-spacing: 2px;
+    }
+
+    button {
+      background: #004b56;
+      border: none;
+      border-radius: 10px;
+      font-family: 'Courier New', Courier, monospace;
+      padding: 12px 20px;
+      color: #fff;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #007684;
+      transform: scale(1.05);
+    }
+
+    #parentbt {
+      display: none;
+      justify-content: center;  
+      flex-wrap: wrap;          
+      margin-top: 30px;
+      gap: 20px;
+    }
+
+    .child {
+      background: rgba(255, 255, 255, 0.1); 
+      border-radius: 20px;
+      padding: 20px;
+      width: 280px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .child:hover {
+      background: rgba(255, 255, 255, 0.2);
+      transform: scale(1.05);
+    }
+
+    img {
+      width: 100%;
+      height: auto;
+      border-radius: 15px;
+      margin-bottom: 10px;
+    }
+
+    h3, h6 {
+      margin: 5px 0;
+    }
+
+    h6 {
+      font-weight: normal;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>My T-shirts</h1>
+  <button id="show">Show the T-shirts</button>
+
+  <div id="parentbt" class="parent">
+    <div class="child">
+      <img src="c:\Users\OSOS\Downloads\Task 3_9\store\Outfit_4.webp">
+      <h3>Oversized R1 T-Shirt</h3>
+      <h6>size : M, S, XL, XXL, 3XL</h6>
+      <h3>525.00 EGP</h3>
+    </div>
+
+    <div class="child">
+      <img src="c:\Users\OSOS\Downloads\Task 3_9\store\022A5146.webp">
+      <h3>Oversized R2 T-Shirt</h3>
+      <h6>size : M, S, XL, XXL, 3XL</h6>
+      <h3>525.00 EGP</h3>
+    </div>
+
+    <div class="child">
+      <img src="c:\Users\OSOS\Downloads\Task 3_9\store\273A0023.webp">
+      <h3>Classic Twenty Seven T-Shirt</h3>
+      <h6>size : M, S, XL, XXL, 3XL</h6>
+      <h3>700.00 EGP</h3>
+    </div>
+  </div>
+
+  <script>
+    let show = document.getElementById("show"); 
+    let parentbt = document.getElementById("parentbt");
+
+    show.addEventListener("click", function() {
+      if (parentbt.style.display === "none" || parentbt.style.display === "") {
+        parentbt.style.display = "flex";
+        show.textContent = "Hide the T-shirts";
+      } else {
+        parentbt.style.display = "none";
+        show.textContent = "Show the T-shirts";
+      }
+    });
+  </script>
+
+</body>
+</html>
